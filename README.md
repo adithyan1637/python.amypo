@@ -1,0 +1,2 @@
+# python.amypo
+python codes
